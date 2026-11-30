@@ -9,6 +9,10 @@ repo_url = "https://github.com/SimplifyJobs/fastapi-gcp-tasks"
 repo_name = "SimplifyJobs/fastapi-gcp-tasks"
 edit_uri = "edit/master/docs/"
 
+# mkdocstrings renders these sources, so a change to them must invalidate the
+# build cache, not just the Markdown pages that reference them.
+watch = ["fastapi_gcp_tasks"]
+
 nav = [
   { "Home" = "index.md" },
   { "Getting started" = "getting-started.md" },
