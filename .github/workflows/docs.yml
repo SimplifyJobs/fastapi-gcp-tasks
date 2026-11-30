@@ -37,7 +37,7 @@ jobs:
         run: uv sync --locked --group docs
 
       - name: Build docs
-        run: uv run --group docs mkdocs build --strict
+        run: uv run --group docs zensical build --strict
 
       - name: Upload Pages artifact
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'

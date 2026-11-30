@@ -10,7 +10,7 @@ test:
 	uv run pytest -q -x -s
 
 docs:
-	uv run --group docs mkdocs serve
+	uv run --group docs zensical serve
 
 docs-build:
-	uv run --group docs mkdocs build --strict
+	uv run --group docs zensical build --strict
